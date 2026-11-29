@@ -1,0 +1,73 @@
+[
+  {
+    "id_nota": "NOT_BAC_882",
+    "id_muestra": "MUE_2026_041",
+    "id_usuario": "usr_bacteriologo1",
+    "fecha_registro": "2026-11-10",
+    "observacion_microscopia": "Bacilos Gram negativos rectos no fermentadores, oxidasa positivos, con pigmento difusible piocianina y olor característico a uvas/tortilla de maíz. Sospecha alta MDR.",
+    "olor_caracteristico": "Aromático dulce (similar a uvas)",
+    "etiquetas": [
+      "UCI",
+      "MDR_Sospecha",
+      "Alerta_Epidemiologica",
+      "Gram_Negativo"
+    ],
+    "morfologia_colonia": {
+      "color": "Verde azulado metálico",
+      "hemolisis": "Beta",
+      "borde": "Irregular"
+    },
+    "condiciones_incubacion": {
+      "temperatura_c": 37.0,
+      "tiempo_horas": 24.0,
+      "ambiente": "Aerobio"
+    }
+  },
+  {
+    "id_nota": "NOT_BAC_883",
+    "id_muestra": "MUE_2026_042",
+    "id_usuario": "usr_bacteriologo2",
+    "fecha_registro": "2026-11-12",
+    "observacion_microscopia": "Bacilos Gram negativos fermentadores de lactosa en agar MacConkey, indol positivos. Perfil compatible con BLEE pero conservando sensibilidad completa a carbapenémicos.",
+    "olor_caracteristico": "Fétido indólico",
+    "etiquetas": [
+      "Urgencias",
+      "BLEE_Positivo",
+      "Control_No_MDR"
+    ],
+    "morfologia_colonia": {
+      "color": "Rosado intenso",
+      "hemolisis": "Gamma",
+      "borde": "Entero"
+    },
+    "condiciones_incubacion": {
+      "temperatura_c": 35.5,
+      "tiempo_horas": 18.0,
+      "ambiente": "Aerobio"
+    }
+  },
+  {
+    "id_nota": "NOT_BAC_884",
+    "id_muestra": "MUE_2026_043",
+    "id_usuario": "usr_bacteriologo1",
+    "fecha_registro": "2026-11-14",
+    "observacion_microscopia": "Cocos Gram positivos agrupados en racimos, catalasa y coagulasa positivos. Abundantes polimorfonucleares. Fenotipo resistente a meticilina/oxacilina (MRSA), requiere aislamiento.",
+    "olor_caracteristico": "Ligeramente rancio",
+    "etiquetas": [
+      "Hospitalizacion",
+      "MRSA",
+      "Aislamiento_Contacto",
+      "Gram_Positivo"
+    ],
+    "morfologia_colonia": {
+      "color": "Dorado / Amarillo",
+      "hemolisis": "Beta",
+      "borde": "Entero"
+    },
+    "condiciones_incubacion": {
+      "temperatura_c": 36.5,
+      "tiempo_horas": 24.0,
+      "ambiente": "Aerobio"
+    }
+  }
+]

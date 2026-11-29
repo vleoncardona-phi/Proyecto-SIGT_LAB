@@ -1,0 +1,154 @@
+{
+  "Pseudomonas aeruginosa": {
+    "Ceftazidima": {
+      "familia": "Cefalosporinas",
+      "sensible_max": 8.0,
+      "resistente_min": 32.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (P. aeruginosa)"
+    },
+    "Ciprofloxacina": {
+      "familia": "Fluoroquinolonas",
+      "sensible_max": 0.5,
+      "resistente_min": 2.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (P. aeruginosa)"
+    },
+    "Meropenem": {
+      "familia": "Carbapenemicos",
+      "sensible_max": 2.0,
+      "resistente_min": 8.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (P. aeruginosa)"
+    },
+    "Amikacina": {
+      "familia": "Aminoglucosidos",
+      "sensible_max": 16.0,
+      "resistente_min": 64.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (P. aeruginosa)"
+    }
+  },
+  "Escherichia coli": {
+    "Ceftriaxona": {
+      "familia": "Cefalosporinas",
+      "sensible_max": 1.0,
+      "resistente_min": 4.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    },
+    "Meropenem": {
+      "familia": "Carbapenemicos",
+      "sensible_max": 1.0,
+      "resistente_min": 4.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    },
+    "Ciprofloxacina": {
+      "familia": "Fluoroquinolonas",
+      "sensible_max": 0.25,
+      "resistente_min": 1.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    },
+    "Gentamicina": {
+      "familia": "Aminoglucosidos",
+      "sensible_max": 4.0,
+      "resistente_min": 16.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    }
+  },
+  "Staphylococcus aureus": {
+    "Oxacilina": {
+      "familia": "Penicilinas",
+      "sensible_max": 2.0,
+      "resistente_min": 4.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (S. aureus - control MRSA)"
+    },
+    "Vancomicina": {
+      "familia": "Glicopeptidos",
+      "sensible_max": 2.0,
+      "resistente_min": 16.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (S. aureus)"
+    },
+    "Linezolid": {
+      "familia": "Oxazolidinonas",
+      "sensible_max": 4.0,
+      "resistente_min": 8.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (S. aureus)"
+    }
+  },
+  "Klebsiella pneumoniae": {
+    "Ceftriaxona": {
+      "familia": "Cefalosporinas",
+      "sensible_max": 1.0,
+      "resistente_min": 4.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    },
+    "Ciprofloxacina": {
+      "familia": "Fluoroquinolonas",
+      "sensible_max": 0.25,
+      "resistente_min": 1.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    },
+    "Meropenem": {
+      "familia": "Carbapenemicos",
+      "sensible_max": 1.0,
+      "resistente_min": 4.0,
+      "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (Enterobacterales)"
+    }
+  },
+  "Ceftazidima": {
+    "familia": "Cefalosporinas",
+    "sensible_max": 8.0,
+    "resistente_min": 32.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / P. aeruginosa)"
+  },
+  "Ciprofloxacina": {
+    "familia": "Fluoroquinolonas",
+    "sensible_max": 0.5,
+    "resistente_min": 2.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / P. aeruginosa)"
+  },
+  "Meropenem": {
+    "familia": "Carbapenemicos",
+    "sensible_max": 2.0,
+    "resistente_min": 8.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / P. aeruginosa)"
+  },
+  "Ceftriaxona": {
+    "familia": "Cefalosporinas",
+    "sensible_max": 1.0,
+    "resistente_min": 4.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / Enterobacterales)"
+  },
+  "Oxacilina": {
+    "familia": "Penicilinas",
+    "sensible_max": 2.0,
+    "resistente_min": 4.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / S. aureus)"
+  },
+  "Penicilina": {
+    "familia": "Penicilinas",
+    "sensible_max": 0.12,
+    "resistente_min": 0.25,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General)"
+  },
+  "Gentamicina": {
+    "familia": "Aminoglucosidos",
+    "sensible_max": 4.0,
+    "resistente_min": 16.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General)"
+  },
+  "Amikacina": {
+    "familia": "Aminoglucosidos",
+    "sensible_max": 16.0,
+    "resistente_min": 64.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General)"
+  },
+  "Vancomicina": {
+    "familia": "Glicopeptidos",
+    "sensible_max": 2.0,
+    "resistente_min": 16.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / S. aureus)"
+  },
+  "Linezolid": {
+    "familia": "Oxazolidinonas",
+    "sensible_max": 4.0,
+    "resistente_min": 8.0,
+    "fuente": "CLSI M100 (34th-36th Ed.) - Referencia académica SIGT-LAB (General / S. aureus)"
+  }
+}

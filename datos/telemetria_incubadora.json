@@ -1,0 +1,32 @@
+[
+  {
+    "id_registro": "TEL_041_06H",
+    "id_muestra": "MUE_2026_041",
+    "fecha_hora": "2026-11-10T06:00:00",
+    "tiempo_horas": 6,
+    "crecimiento": 1500,
+    "temperatura_c": 37.0,
+    "co2_pct": 5.0,
+    "humedad_pct": 85.0
+  },
+  {
+    "id_registro": "TEL_041_12H",
+    "id_muestra": "MUE_2026_041",
+    "fecha_hora": "2026-11-10T12:00:00",
+    "tiempo_horas": 12,
+    "crecimiento": 52000,
+    "temperatura_c": 37.1,
+    "co2_pct": 5.1,
+    "humedad_pct": 84.6
+  },
+  {
+    "id_registro": "TEL_041_18H",
+    "id_muestra": "MUE_2026_041",
+    "fecha_hora": "2026-11-10T18:00:00",
+    "tiempo_horas": 18,
+    "crecimiento": 410000,
+    "temperatura_c": 36.9,
+    "co2_pct": 5.0,
+    "humedad_pct": 85.3
+  }
+]

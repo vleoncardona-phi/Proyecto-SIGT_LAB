@@ -1,0 +1,41 @@
+[
+  {
+    "id_archivo": "IMG_9012",
+    "id_muestra": "MUE_2026_041",
+    "fecha": "2026-11-10",
+    "ruta_archivo": "/uploads/laboratorio/2026/gram_pseudomonas_041.jpg",
+    "tipo": "imagen_microscopio",
+    "descripcion": "Fotografía de tinción de Gram 100x con aceite de inmersión (bacilos Gram negativos).",
+    "metadatos": {
+      "resolucion": "1920x1080",
+      "aumento": "100x",
+      "microscopio_id": "MIC-BIO-03"
+    }
+  },
+  {
+    "id_archivo": "ESP_9013",
+    "id_muestra": "MUE_2026_043",
+    "fecha": "2026-11-14",
+    "ruta_archivo": "/uploads/laboratorio/2026/maldi_staph_043.mzml",
+    "tipo": "espectro_maldi",
+    "descripcion": "Captura de espectrometría MALDI-TOF confirmatoria de Staphylococcus aureus.",
+    "metadatos": {
+      "score_confianza": 2.36,
+      "equipo_id": "MALDI-BIO-01",
+      "rango_mz": "2000-20000"
+    }
+  },
+  {
+    "id_archivo": "FOT_9014",
+    "id_muestra": "MUE_2026_042",
+    "fecha": "2026-11-12",
+    "ruta_archivo": "/uploads/laboratorio/2026/turbidez_ecoli_042.csv",
+    "tipo": "analisis_fotometrico",
+    "descripcion": "Curva nefelométrica McFarland 0.5 previo a montaje de microdilución en caldo.",
+    "metadatos": {
+      "longitud_onda_nm": 600,
+      "absorbancia_od": 0.09,
+      "escala_mcfarland": 0.5
+    }
+  }
+]
