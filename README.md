@@ -1,5 +1,11 @@
 # SIGT-LAB — Sistema de Gestión, Trazabilidad Microbiológica y Análisis de Resistencia Antimicrobiana
 
+Realizado por: 
+- Ana Sofía Blandón
+- Julián Naranjo
+- Emmanuel Agredo
+- Valeria Leon
+
 **SIGT-LAB** es una aplicación de consola hecha en Python para el proyecto final de Informática 1. La idea del proyecto es simular cómo un laboratorio de microbiología clínica lleva el control de sus muestras bacteriológicas, cultivos y antibiogramas, utilizando dos tipos de bases de datos. Es una aplicación pensada para organizar la información de una forma mucho más eficiente y simular la situación que se puede presentar en un laboratorio clínico; incluyendo un sistema de alertas y clasificación de bacterias multirresistentes a antibióticos. 
 
 ---
