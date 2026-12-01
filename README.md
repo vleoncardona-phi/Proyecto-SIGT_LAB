@@ -48,8 +48,10 @@ SIGT-LAB/
 ├── analisis.py                 # Interpretación CMI (CLSI), alertas MDR y tendencias de crecimiento
 ├── exportaciones.py            # Exportación JSON, resumen clínico TXT y órdenes XML HL7/FHIR
 ├── generador_datasets_v3.py    # Generador de datasets clínicos CLSI y casos QA
-├── precarga.py                 # [Pendiente de documentar detalles al integrar el archivo]
-├── main.py                     # [Pendiente de documentar menú/flujo principal al integrar el archivo]
+├── precarga.py                 # Carga datos de prueba en las bases de datos MySQL y MongoDB
+├── validaciones.py             # Funciones de validaciones para datos
+├── menus.py                    # Menus personalizados según el usuario
+├── main.py                     # Flujo del programa: conección a las bases de datos, autenticación de usuario, menú
 ├── datos/
 │   ├── usuarios_credenciales.csv
 │   ├── log_accesos.txt
